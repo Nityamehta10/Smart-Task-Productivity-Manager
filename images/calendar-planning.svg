@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+  <title>Calendar planning illustration</title>
+  <rect width="800" height="560" rx="28" fill="#e8eee7"/>
+  <rect x="106" y="72" width="588" height="420" rx="18" fill="#fbfaf6"/>
+  <rect x="106" y="72" width="588" height="86" rx="18" fill="#205b57"/>
+  <rect x="154" y="55" width="18" height="60" rx="9" fill="#d59b4d"/>
+  <rect x="628" y="55" width="18" height="60" rx="9" fill="#d59b4d"/>
+  <text x="154" y="128" font-family="Georgia,serif" font-size="30" fill="#fbfaf6">November / week 03</text>
+  <g fill="#536261" font-family="monospace" font-size="16">
+    <text x="158" y="206">MON</text><text x="254" y="206">TUE</text><text x="350" y="206">WED</text><text x="446" y="206">THU</text><text x="542" y="206">FRI</text>
+  </g>
+  <g stroke="#d9ded7" stroke-width="2">
+    <path d="M142 228h516M142 294h516M142 360h516M142 426h516"/>
+    <path d="M238 184v264M334 184v264M430 184v264M526 184v264M622 184v264"/>
+  </g>
+  <circle cx="286" cy="260" r="20" fill="#d59b4d"/>
+  <circle cx="478" cy="326" r="20" fill="#cf7861"/>
+  <rect x="154" y="386" width="122" height="18" rx="9" fill="#dce9e3"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+  <title>Digital workspace illustration</title>
+  <rect width="800" height="560" rx="28" fill="#153f3d"/>
+  <rect x="90" y="78" width="620" height="352" rx="16" fill="#fbfaf6"/>
+  <rect x="90" y="78" width="620" height="58" rx="16" fill="#e8eee7"/>
+  <circle cx="127" cy="107" r="8" fill="#cf7861"/>
+  <circle cx="153" cy="107" r="8" fill="#d59b4d"/>
+  <circle cx="179" cy="107" r="8" fill="#205b57"/>
+  <rect x="130" y="174" width="208" height="210" rx="10" fill="#dce9e3"/>
+  <rect x="370" y="174" width="276" height="48" rx="10" fill="#f5f1e8"/>
+  <rect x="370" y="244" width="128" height="140" rx="10" fill="#f0dfc1"/>
+  <rect x="518" y="244" width="128" height="140" rx="10" fill="#dce9e3"/>
+  <rect x="154" y="204" width="120" height="12" rx="6" fill="#205b57"/>
+  <rect x="154" y="236" width="144" height="12" rx="6" fill="#a9bdb1"/>
+  <rect x="154" y="268" width="104" height="12" rx="6" fill="#a9bdb1"/>
+  <path d="M480 178v40M460 198h40" stroke="#205b57" stroke-width="5" stroke-linecap="round"/>
+</svg>

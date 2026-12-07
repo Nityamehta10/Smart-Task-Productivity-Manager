@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about the thinking behind Smart Task Productivity Manager.">
+    <title>About | Smart Task Productivity Manager</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+      (function(){var t=localStorage.getItem('smarttask-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Smart Task Productivity Manager home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a>
+        <nav class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a class="is-active" aria-current="page" href="about.html">About</a><a href="division.html">Division</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+        <div class="header-tools">
+          <button type="button" id="search-toggle" class="icon-btn search-trigger-btn" aria-label="Search website">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+            <kbd>/</kbd>
+          </button>
+          <button type="button" id="theme-toggle" class="icon-btn theme-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false" title="Switch Light / Dark Mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <div class="header-actions"><a class="text-link" href="login.html">Login</a><a class="button button-small" href="registration.html">Registration</a></div>
+      </div>
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-links">
+          <a href="index.html">Home <span>→</span></a>
+          <a href="workspace.html">Workspace <span>→</span></a>
+          <a class="is-active" aria-current="page" href="about.html">About <span>→</span></a>
+          <a href="division.html">Division <span>→</span></a>
+          <a href="gallery.html">Gallery <span>→</span></a>
+          <a href="contact.html">Contact <span>→</span></a>
+          <div class="mobile-nav-divider"></div>
+          <a href="login.html">Login <span>→</span></a>
+          <a href="registration.html">Registration <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="content-section">
+        <div class="shell content-stack">
+          <article class="info-block"><div><p class="eyebrow">Introduction</p><h2>A clear place to <em>begin.</em></h2></div><div class="body-copy"><p>Smart Task &amp; Productivity Manager is a college examination project that provides a calm, interactive workspace for organizing tasks, priorities, projects, focus sessions, and progress.</p><p>Built with semantic HTML5, responsive CSS3 (with Light &amp; Dark themes), and pure vanilla JavaScript, it pairs clean visual craft with real client-side interactivity.</p></div></article>
+          <article class="info-block"><div><p class="eyebrow">Problem statement</p><h2>Too many tasks can hide the <em>next step.</em></h2></div><div class="body-copy"><p>Students and professionals often manage several assignments, priorities, deadlines, and progress updates at the same time. When this information is written in disconnected notes or remembered manually, important work can be missed and progress becomes difficult to review.</p><p>Smart Task addresses this problem with a structured interface that keeps the current task, its priority, and its progress visible together.</p></div></article>
+          <article id="objectives" class="info-block"><div><p class="eyebrow">Objectives</p><h2>What the project aims to <em>support.</em></h2></div><div class="objective-list"><ul><li>Organize daily tasks and projects in one readable view.</li><li>Identify high, medium, and low task priorities.</li><li>Track work from pending to in progress and completed.</li><li>Improve focus with live Pomodoro timers and notes.</li><li>Provide validated forms, dark mode, search, and gallery previews.</li></ul></div></article>
+          <article class="info-block"><div><p class="eyebrow">Key features</p><h2>Designed around useful <em>signals.</em></h2></div><div class="body-copy"><p>Major features include live task &amp; project management with localStorage persistence, Pomodoro focus timing, weekly progress analytics, Light/Dark mode switching, responsive JS navigation, sitewide search, interactive gallery slider with lightbox preview, and comprehensive form validation across Login, Registration, and Contact.</p></div></article>
+          <article class="info-block"><div><p class="eyebrow">Benefits</p><h2>Useful for study, work, and <em>review.</em></h2></div><div class="body-copy"><p>The system helps students plan academic work, helps professionals separate urgent actions from future work, and gives teams a shared visual language for discussing progress.</p></div></article>
+        </div>
+      </section>
+      <section class="dark-band">
+        <div class="shell dark-band-grid">
+          <div><p class="eyebrow eyebrow-light">Future scope</p><h2>Ready to scale into a <em>cloud platform.</em></h2></div>
+          <p>Possible future backend enhancements include multi-device cloud synchronization, server-side authentication, push reminders, shared team workspaces, and exportable semester analytics.</p>
+        </div>
+      </section>
+      <section class="content-section">
+        <div class="shell split-callout">
+          <div class="callout-number">NEXT / STEP</div>
+          <div><h2>See the five divisions in <em>context.</em></h2></div>
+          <div class="callout-copy"><p>Each division explains one part of the task and productivity workflow, connected directly to the live workspace.</p><a class="button" href="division.html">View Division information <span aria-hidden="true">→</span></a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a><p class="footer-note">An interactive workspace built for Diploma Computer Engineering WDT-2 using HTML5, CSS3, and JavaScript.</p></div>
+        <div><span class="footer-label">Explore</span><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a href="about.html">About</a><a href="division.html">Division</a><a href="gallery.html">Gallery</a></div>
+        <div><span class="footer-label">Connect</span><a href="contact.html">Contact</a><a href="login.html">Login</a><a href="registration.html">Registration</a></div>
+      </div>
+      <div class="shell footer-bottom"><span>© 2026 Smart Task &amp; Productivity Manager</span><span>HTML5 · CSS3 · JavaScript</span></div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

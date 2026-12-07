@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+  <title>Goal setting illustration</title>
+  <rect width="800" height="560" rx="28" fill="#153f3d"/>
+  <circle cx="400" cy="278" r="192" fill="none" stroke="#dce9e3" stroke-width="3"/>
+  <circle cx="400" cy="278" r="140" fill="none" stroke="#d59b4d" stroke-width="16"/>
+  <circle cx="400" cy="278" r="84" fill="none" stroke="#cf7861" stroke-width="16"/>
+  <circle cx="400" cy="278" r="34" fill="#d59b4d"/>
+  <path d="M400 278 606 111" fill="none" stroke="#fbfaf6" stroke-width="8" stroke-linecap="round"/>
+  <path d="m594 112 18-3-4 18" fill="none" stroke="#fbfaf6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#fbfaf6">A direction worth returning to</text>
+</svg>

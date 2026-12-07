@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+  <title>Team collaboration illustration</title>
+  <rect width="800" height="560" rx="28" fill="#dce9e3"/>
+  <circle cx="268" cy="206" r="64" fill="#d59b4d"/>
+  <circle cx="532" cy="206" r="64" fill="#cf7861"/>
+  <circle cx="400" cy="160" r="64" fill="#205b57"/>
+  <path d="M145 430c8-94 67-143 123-143s115 49 123 143" fill="#f0dfc1"/>
+  <path d="M409 430c8-94 67-143 123-143s115 49 123 143" fill="#f0dfc1"/>
+  <path d="M253 430c8-113 67-174 147-174s139 61 147 174" fill="#153f3d"/>
+  <rect x="90" y="446" width="620" height="8" rx="4" fill="#205b57" opacity=".2"/>
+</svg>

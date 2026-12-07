@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore the five Smart Task divisions for task organization, priorities, progress, dashboard review, and user management.">
+    <title>Division-Related Information | Smart Task Productivity Manager</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+      (function(){var t=localStorage.getItem('smarttask-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Smart Task Productivity Manager home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a>
+        <nav class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a href="about.html">About</a><a class="is-active" aria-current="page" href="division.html">Division</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+        <div class="header-tools">
+          <button type="button" id="search-toggle" class="icon-btn search-trigger-btn" aria-label="Search website">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+            <kbd>/</kbd>
+          </button>
+          <button type="button" id="theme-toggle" class="icon-btn theme-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false" title="Switch Light / Dark Mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <div class="header-actions"><a class="text-link" href="login.html">Login</a><a class="button button-small" href="registration.html">Registration</a></div>
+      </div>
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-links">
+          <a href="index.html">Home <span>→</span></a>
+          <a href="workspace.html">Workspace <span>→</span></a>
+          <a href="about.html">About <span>→</span></a>
+          <a class="is-active" aria-current="page" href="division.html">Division <span>→</span></a>
+          <a href="gallery.html">Gallery <span>→</span></a>
+          <a href="contact.html">Contact <span>→</span></a>
+          <div class="mobile-nav-divider"></div>
+          <a href="login.html">Login <span>→</span></a>
+          <a href="registration.html">Registration <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="shell page-hero-grid">
+          <div>
+            <p class="breadcrumb"><a href="index.html">Home</a> / Division</p>
+            <h1>Division-Related <em>Information.</em></h1>
+          </div>
+          <div class="page-hero-copy">
+            <p>Each division explains one part of the Smart Task workflow — now connected live to your interactive workspace.</p>
+            <p class="mono-note">Division / feature architecture</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="shell">
+          <div class="module-intro">
+            <h2>The tools stay out of the way. The <em>work</em> stays in view.</h2>
+            <p>Start with the day in front of you, then zoom out only when the moment calls for it. Search any division or module below.</p>
+          </div>
+
+          <div class="inline-search-bar">
+            <div class="inline-search-field">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input id="division-search-input" type="search" placeholder="Search divisions (e.g. Priority, Dashboard, Progress, User)..." aria-label="Filter divisions">
+            </div>
+            <span class="inline-search-count" id="division-search-count">Showing 5 of 5 divisions</span>
+          </div>
+
+          <div class="module-list">
+            <article id="div-task-management" class="module-row"><span class="module-code">01</span><div><h3>Task Management</h3><span class="module-meta">Organize / act</span></div><div class="division-detail"><p>Create, edit, delete, complete, and filter daily tasks and projects in your live workspace.</p><div class="division-actions"><span>Add</span><span>Edit</span><span>Delete</span><span>View</span><span>Organize</span></div></div><a class="module-arrow" href="workspace.html" title="Open Live Task Manager" aria-label="Open Task Management">↗</a></article>
+            <article id="div-priority-management" class="module-row"><span class="module-code">02</span><div><h3>Priority Management</h3><span class="module-meta">Decide / focus</span></div><div class="division-detail"><p>Priority labels help users filter and decide which work needs attention first.</p><div class="division-badges"><span class="priority-high">High</span><span class="priority-medium">Medium</span><span class="priority-low">Low</span></div></div><a class="module-arrow" href="workspace.html" title="Filter by Priority" aria-label="Open Priority Management">↗</a></article>
+            <article id="div-progress-tracking" class="module-row"><span class="module-code">03</span><div><h3>Progress Tracking</h3><span class="module-meta">Measure / learn</span></div><div class="division-detail"><p>Live status pills track whether each task is pending, in progress, or completed with one-click transitions.</p><div class="status-pills"><span>Pending</span><span class="is-progress">In Progress</span><span class="is-complete">Completed</span></div></div><a class="module-arrow" href="workspace.html" title="Track Progress" aria-label="Open Progress Tracking">↗</a></article>
+            <article id="div-productivity-dashboard" class="module-row"><span class="module-code">04</span><div><h3>Productivity Dashboard</h3><span class="module-meta">Review / live metrics</span></div><div class="division-detail"><p>Synced directly with your active tasks: summarizes total, completed, pending, high-priority counts, and live progress percentage.</p><div class="division-stats" id="division-live-stats"><span><b>6</b>Total</span><span><b>2</b>Done</span><span><b>4</b>Pending</span><span><b>3</b>High</span><span><b>33%</b>Progress</span></div></div><a class="module-arrow" href="workspace.html" title="Open Live Dashboard" aria-label="Open Productivity Dashboard">↗</a></article>
+            <article id="div-user-management" class="module-row"><span class="module-code">05</span><div><h3>User Management</h3><span class="module-meta">Access / validation</span></div><div class="division-detail"><p>Validated login and registration forms check required fields, email format, mobile number, and strong password rules.</p><div class="division-actions"><span>Login</span><span>Registration</span><span>Profile Greeting</span></div></div><a class="module-arrow" href="registration.html" title="Open Registration" aria-label="Open User Management">↗</a></article>
+          </div>
+          <p id="division-empty-msg" class="empty-filter-msg" hidden>No division matched your search term. Clear the search box to see all 5 divisions.</p>
+        </div>
+      </section>
+
+      <section class="section section-tinted">
+        <div class="shell split-callout">
+          <div class="callout-number">FLOW / 05</div>
+          <div><p class="eyebrow">A practical loop</p><h2>Capture it. Choose it. <em>Close it.</em></h2></div>
+          <div class="callout-copy"><p>The five divisions are live and connected. Create a task, assign a priority, advance its status, and watch the dashboard stats update automatically.</p><a class="button button-dark" href="workspace.html">Try Live Workspace <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a><p class="footer-note">An interactive workspace built for Diploma Computer Engineering WDT-2 using HTML5, CSS3, and JavaScript.</p></div>
+        <div><span class="footer-label">Explore</span><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a href="about.html">About</a><a href="division.html">Division</a><a href="gallery.html">Gallery</a></div>
+        <div><span class="footer-label">Connect</span><a href="contact.html">Contact</a><a href="login.html">Login</a><a href="registration.html">Registration</a></div>
+      </div>
+      <div class="shell footer-bottom"><span>© 2026 Smart Task &amp; Productivity Manager</span><span>HTML5 · CSS3 · JavaScript</span></div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

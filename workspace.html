@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Smart Task Live Workspace — manage daily tasks, priorities, Pomodoro focus sessions, projects, weekly pulse, and study notes.">
+    <title>Live Workspace | Smart Task Productivity Manager</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+      (function(){var t=localStorage.getItem('smarttask-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Smart Task Productivity Manager home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span><strong>Smart Task</strong><small>Productivity Manager</small></span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a class="is-active" aria-current="page" href="workspace.html">Workspace</a>
+          <a href="about.html">About</a>
+          <a href="division.html">Division</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <button type="button" id="search-toggle" class="icon-btn search-trigger-btn" aria-label="Search website">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+            <kbd>/</kbd>
+          </button>
+          <button type="button" id="theme-toggle" class="icon-btn theme-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false" title="Switch Light / Dark Mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <div class="header-actions">
+          <a class="text-link" href="login.html">Login</a>
+          <a class="button button-small" href="registration.html">Registration</a>
+        </div>
+      </div>
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-links">
+          <a href="index.html">Home <span>→</span></a>
+          <a class="is-active" aria-current="page" href="workspace.html">Workspace <span>→</span></a>
+          <a href="about.html">About <span>→</span></a>
+          <a href="division.html">Division <span>→</span></a>
+          <a href="gallery.html">Gallery <span>→</span></a>
+          <a href="contact.html">Contact <span>→</span></a>
+          <div class="mobile-nav-divider"></div>
+          <a href="login.html">Login <span>→</span></a>
+          <a href="registration.html">Registration <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="shell page-hero-grid">
+          <div>
+            <p class="breadcrumb"><a href="index.html">Home</a> / Live Workspace</p>
+            <h1>Your Live <em>Workspace.</em></h1>
+          </div>
+          <div class="page-hero-copy">
+            <p>Create, edit, prioritize, and complete tasks, run Pomodoro focus sessions, group work by project, track weekly pulse, and save study notes — all stored locally in your browser.</p>
+            <p class="mono-note" id="dash-date">Interactive Workspace / localStorage Synced</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="task-workspace" class="workspace-section" style="border-top:0;padding-top:56px;">
+        <div class="shell">
+          <div class="workspace-header">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Smart Task App</p>
+              <h2 id="dash-greeting">Good morning, Student<span class="accent-period">.</span></h2>
+            </div>
+            <div class="ws-filters">
+              <button type="button" id="ws-clear-done" class="ws-action-btn">Clear Completed</button>
+              <button type="button" id="ws-reset-demo" class="ws-action-btn">Reset Demo Tasks</button>
+            </div>
+          </div>
+
+          <div class="workspace-stats-bar">
+            <div class="ws-stat-card"><small>Total Tasks</small><strong id="ws-stat-total">6</strong></div>
+            <div class="ws-stat-card"><small>Completed</small><strong id="ws-stat-done">2</strong></div>
+            <div class="ws-stat-card"><small>In Progress</small><strong id="ws-stat-inprogress">2</strong></div>
+            <div class="ws-stat-card"><small>Open / Pending</small><strong id="ws-stat-pending">4</strong></div>
+            <div class="ws-stat-card">
+              <small>Overall Progress</small>
+              <strong id="ws-stat-pct">33%</strong>
+              <div class="ws-progress-track"><div id="ws-progress-fill" class="ws-progress-fill"></div></div>
+            </div>
+          </div>
+
+          <div class="ws-app-tabs" role="tablist" aria-label="Workspace modules">
+            <button type="button" class="ws-app-tab is-active" data-ws-tab="today" role="tab" aria-selected="true">□ Today &amp; Tasks <span class="ws-tab-count" id="tab-count-tasks">6</span></button>
+            <button type="button" class="ws-app-tab" data-ws-tab="focus" role="tab" aria-selected="false">◷ Focus Time</button>
+            <button type="button" class="ws-app-tab" data-ws-tab="projects" role="tab" aria-selected="false">⌁ Projects <span class="ws-tab-count" id="tab-count-projects">4</span></button>
+            <button type="button" class="ws-app-tab" data-ws-tab="pulse" role="tab" aria-selected="false">▣ Weekly Pulse</button>
+            <button type="button" class="ws-app-tab" data-ws-tab="notes" role="tab" aria-selected="false">⌘ Notes <span class="ws-tab-count" id="tab-count-notes">2</span></button>
+          </div>
+
+          <!-- PANEL 1: TODAY & TASKS -->
+          <div class="ws-view-panel is-active" data-ws-panel="today">
+            <div class="workspace-grid">
+              <div class="ws-panel">
+                <h3 id="ws-form-heading">Create a new task</h3>
+                <form id="ws-task-form" novalidate>
+                  <div class="form-field">
+                    <label for="ws-title">Task Title *</label>
+                    <input id="ws-title" type="text" placeholder="e.g. Finish WDT-2 JS lab" maxlength="100" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="ws-project">Project / Subject</label>
+                    <input id="ws-project" type="text" placeholder="e.g. WDT-2 Study, Smart Task UI" maxlength="50">
+                  </div>
+                  <div class="ws-form-row">
+                    <div class="form-field">
+                      <label for="ws-priority">Priority</label>
+                      <select id="ws-priority">
+                        <option value="high">High</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="low">Low</option>
+                      </select>
+                    </div>
+                    <div class="form-field">
+                      <label for="ws-status">Status</label>
+                      <select id="ws-status">
+                        <option value="pending" selected>Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-field">
+                    <label for="ws-due">Due Date</label>
+                    <input id="ws-due" type="date">
+                  </div>
+                  <div class="form-field">
+                    <label for="ws-notes">Notes (optional)</label>
+                    <textarea id="ws-notes" rows="2" style="min-height:70px;" placeholder="Add brief details or next step..."></textarea>
+                  </div>
+                  <div class="ws-form-btns">
+                    <button type="submit" id="ws-submit-btn" class="button button-small">Add Task +</button>
+                    <button type="button" id="ws-cancel-edit" class="button button-small button-quiet" hidden>Cancel</button>
+                  </div>
+                </form>
+              </div>
+
+              <div>
+                <div class="ws-toolbar">
+                  <div class="ws-search-box">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input id="ws-search-input" type="search" placeholder="Filter tasks by title, project, or note..." aria-label="Filter tasks">
+                  </div>
+                  <div class="ws-filters">
+                    <select id="ws-filter-status" class="ws-select" aria-label="Filter by status">
+                      <option value="all">All Status</option>
+                      <option value="pending">Pending</option>
+                      <option value="in-progress">In Progress</option>
+                      <option value="completed">Completed</option>
+                    </select>
+                    <select id="ws-filter-priority" class="ws-select" aria-label="Filter by priority">
+                      <option value="all">All Priority</option>
+                      <option value="high">High</option>
+                      <option value="medium">Medium</option>
+                      <option value="low">Low</option>
+                    </select>
+                  </div>
+                </div>
+                <div id="ws-task-list" class="ws-task-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: FOCUS TIME -->
+          <div class="ws-view-panel" data-ws-panel="focus">
+            <div class="focus-workspace-grid">
+              <div class="pomo-card">
+                <p class="eyebrow" style="justify-content:center;">Pomodoro Deep Work</p>
+                <div class="pomo-modes">
+                  <button type="button" class="pomo-mode-btn is-active" data-pomo-minutes="25">Deep Focus (25m)</button>
+                  <button type="button" class="pomo-mode-btn" data-pomo-minutes="5">Short Break (5m)</button>
+                  <button type="button" class="pomo-mode-btn" data-pomo-minutes="15">Long Break (15m)</button>
+                </div>
+                <div class="pomo-clock" id="pomo-clock">25:00</div>
+                <div class="pomo-controls">
+                  <button type="button" id="pomo-start" class="button button-small">Start Focus</button>
+                  <button type="button" id="pomo-reset" class="button button-small button-quiet">Reset</button>
+                  <button type="button" id="pomo-log-now" class="button button-small button-dark">Complete &amp; Log</button>
+                </div>
+              </div>
+              <div class="ws-panel">
+                <h3>Session Log (<span id="pomo-session-count">0</span>)</h3>
+                <p style="font-size:13px;color:var(--ink-soft);">Completed Pomodoro sessions are saved automatically in your browser.</p>
+                <div id="pomo-log-list" class="pomo-log-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 3: PROJECTS -->
+          <div class="ws-view-panel" data-ws-panel="projects">
+            <div id="ws-projects-grid" class="projects-grid"></div>
+          </div>
+
+          <!-- PANEL 4: WEEKLY PULSE -->
+          <div class="ws-view-panel" data-ws-panel="pulse">
+            <div class="pulse-grid">
+              <div class="ws-panel">
+                <h3>Weekly Completion Pulse</h3>
+                <p style="font-size:13px;color:var(--ink-soft);margin-bottom:18px;">Today’s amber bar updates live as you complete tasks in your workspace.</p>
+                <div id="ws-pulse-bars" class="pulse-bars-wrap"></div>
+              </div>
+              <div class="ws-panel">
+                <h3>Priority &amp; Status Breakdown</h3>
+                <div id="ws-pulse-breakdown" class="pomo-log-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 5: NOTES -->
+          <div class="ws-view-panel" data-ws-panel="notes">
+            <div class="workspace-grid">
+              <div class="ws-panel">
+                <h3>Add a study note</h3>
+                <form id="ws-note-form" novalidate>
+                  <div class="form-field">
+                    <label for="ws-note-title">Note Title</label>
+                    <input id="ws-note-title" type="text" placeholder="e.g. Exam revision pointers" maxlength="80" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="ws-note-body">Content</label>
+                    <textarea id="ws-note-body" rows="4" placeholder="Write quick thoughts, reminders, or key formulas..." required></textarea>
+                  </div>
+                  <button type="submit" class="button button-small">Save Note +</button>
+                </form>
+              </div>
+              <div id="ws-notes-grid" class="notes-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a><p class="footer-note">An interactive workspace built for Diploma Computer Engineering WDT-2 using HTML5, CSS3, and JavaScript.</p></div>
+        <div><span class="footer-label">Explore</span><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a href="about.html">About</a><a href="division.html">Division</a><a href="gallery.html">Gallery</a></div>
+        <div><span class="footer-label">Connect</span><a href="contact.html">Contact</a><a href="login.html">Login</a><a href="registration.html">Registration</a></div>
+      </div>
+      <div class="shell footer-bottom"><span>© 2026 Smart Task &amp; Productivity Manager</span><span>HTML5 · CSS3 · JavaScript</span></div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

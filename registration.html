@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Register for Smart Task Productivity Manager with full JavaScript form validation.">
+    <title>Registration | Smart Task Productivity Manager</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script>
+      (function(){var t=localStorage.getItem('smarttask-theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}})();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Smart Task Productivity Manager home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a>
+        <nav class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="workspace.html">Workspace</a><a href="about.html">About</a><a href="division.html">Division</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+        <div class="header-tools">
+          <button type="button" id="search-toggle" class="icon-btn search-trigger-btn" aria-label="Search website">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+            <kbd>/</kbd>
+          </button>
+          <button type="button" id="theme-toggle" class="icon-btn theme-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false" title="Switch Light / Dark Mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <div class="header-actions"><a class="text-link" href="login.html">Login</a><a class="button button-small" href="registration.html" aria-current="page">Registration</a></div>
+      </div>
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-links">
+          <a href="index.html">Home <span>→</span></a>
+          <a href="workspace.html">Workspace <span>→</span></a>
+          <a href="about.html">About <span>→</span></a>
+          <a href="division.html">Division <span>→</span></a>
+          <a href="gallery.html">Gallery <span>→</span></a>
+          <a href="contact.html">Contact <span>→</span></a>
+          <div class="mobile-nav-divider"></div>
+          <a href="login.html">Login <span>→</span></a>
+          <a class="is-active" aria-current="page" href="registration.html">Registration <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="auth-page">
+      <div class="auth-layout">
+        <aside class="auth-aside">
+          <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Smart Task</strong><small>Productivity Manager</small></span></a>
+          <h1>Make space for what <em>matters.</em></h1>
+          <p>Set up your personalized workspace for assignments, projects, focus sessions, and the next thoughtful step.</p>
+        </aside>
+        <section class="auth-form" aria-labelledby="registration-heading">
+          <p class="eyebrow">A considered beginning</p>
+          <h2 id="registration-heading">Registration</h2>
+          <p>All fields are validated in real time using JavaScript before submission.</p>
+          <form id="registration-form" action="#" method="post" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="register-name">Full Name *</label>
+                <input id="register-name" name="name" type="text" placeholder="Student Name" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="register-username">Username *</label>
+                <input id="register-username" name="username" type="text" placeholder="student_username" required>
+              </div>
+              <div class="form-field">
+                <label for="register-email">Email *</label>
+                <input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label for="register-phone">Mobile Number *</label>
+                <input id="register-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" required>
+              </div>
+              <div class="form-field">
+                <label for="register-password">Password *</label>
+                <input id="register-password" name="password" type="password" placeholder="8+ chars, A-z, 0-9, symbol" autocomplete="new-password" required>
+              </div>
+              <div class="form-field">
+                <label for="register-confirm-password">Confirm Password *</label>
+                <input id="register-confirm-password" name="confirm-password" type="password" placeholder="Repeat your password" autocomplete="new-password" required>
+              </div>
+              <div class="form-field">
+                <label for="register-dob">Date of Birth *</label>
+                <input id="register-dob" name="date-of-birth" type="date" required>
+              </div>
+              <div class="form-field">
+                <label for="register-gender">Gender *</label>
+                <select id="register-gender" name="gender" required>
+                  <option value="">Select gender</option>
+                  <option>Female</option>
+                  <option>Male</option>
+                  <option>Non-binary</option>
+                  <option>Prefer not to say</option>
+                </select>
+              </div>
+            </div>
+            <label class="checkbox-line"><input type="checkbox" name="terms" required> I agree to the Terms and Conditions.</label>
+            <div class="form-actions">
+              <button class="button" type="submit">Register <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+          <p class="auth-helper">Already registered? <a href="login.html">Login</a></p>
+          <p class="form-note">Client-side JavaScript validation verifies required fields, email, 10-digit mobile number, and strong password requirements.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-bottom"><span>© 2026 Smart Task &amp; Productivity Manager</span><span>HTML5 · CSS3 · JavaScript</span></div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
